@@ -3,7 +3,7 @@ Este repositorio incluirá el material de trabajo de la asignatura Implantación
 Aquí iré compartiendo guías, guiones de prácticas y actividades voluntarias para complementar lo que vemos en clase y poder trabajar de forma más organizada.
 La idea no es que sea algo “oficial”, sino un espacio práctico donde tener todo el contenido centralizado y bien estructurado.
 
-📚 ¿Qué encontrarás aquí?
+📚 ¿Qué encontrarás aquí?	
 A lo largo del curso se iré subiendo distintos materiales:
 📂 Actividades voluntarias
 Manuales y/o guías de instalación
